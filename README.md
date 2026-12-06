@@ -32,14 +32,14 @@ repository).
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-# copy verified byte-identical: entry.png sha256 785fb8c36a007aa4ba7a711c7f292795f810343d18c80b340c63c8c5d22a4c26 (145559 bytes)
+# copy verified byte-identical: entry.png sha256 12f5a461c791954f02a948e397daa7c988daddfe63f5b8c0b64cf9c3fdad2ff1 (145079 bytes)
 ```
 
 `main.ts` (Node 22, standard library only) copies the repository's `entry.png`
 to `/output/entry.png` and verifies the copy byte for byte, logging both
 sha256 digests. It also refuses to copy a file whose first bytes are not the
 PNG magic, or one over the 1 MiB gate cap. The image is 1024×1024 PNG,
-145,559 bytes (< 1 MiB), drawn by `draw.py` in this repository (PIL
+145,079 bytes (< 1 MiB), drawn by `draw.py` in this repository (PIL
 vector/text drawing, deterministic — two runs produce the same sha256).
 
 ## License

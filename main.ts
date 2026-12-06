@@ -4,7 +4,7 @@
 // printing the sha256 of both so a run can be compared with any other run.
 // Outside the grader's sandbox, point MAKEFUN_OUTPUT_DIR at the directory
 // that should receive the file, for example:
-//   mkdir -p ./out && MAKEFUN_OUTPUT_DIR=./out node main.ts
+//   mkdir -p /tmp/out && MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 //
 // The picture itself was drawn by draw.py (PIL, pure code drawing) from news
 // verified on 6 December 2026; see README.md for the per-story sources.

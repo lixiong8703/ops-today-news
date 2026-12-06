@@ -240,7 +240,7 @@ def main():
     hline(d, M, W - M, fy, INK, 2)
     f_f = font(SANS, 19)
     d.text((M, fy + 12),
-           "Sources: Kyiv Independent · AP · CNN · Reuters · BBC · CCTV — reported 5–6 Dec 2026.",
+           "Sources: Kyiv Independent · AP · CNN · Reuters · BBC · CCTV · Voice from Ukraine.",
            font=f_f, fill=GREY)
     d.text((M, fy + 36), "make.fun daily news image — one image, one day.",
            font=f_f, fill=GREY)
